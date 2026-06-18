@@ -1,0 +1,14 @@
+---
+title: 앱 지원 (Support)
+---
+
+# 앱 지원 (Support)
+
+토익 올인원 · 코토바 학습 앱의 지원 페이지입니다.
+
+## 문의 (Contact)
+- 이메일: plug0915@gmail.com
+
+## 개인정보 처리방침 (Privacy Policy)
+- [토익 올인원](toeic-privacy.html)
+- [코토바 (kotoba)](kotoba-privacy.html)
