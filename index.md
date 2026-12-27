@@ -15,4 +15,5 @@ title: 앱 지원 (Support)
 - [정보처리기사 올인원](cpe-privacy.html)
 
 ## 신비한 식물도감 (Mysterious Plant Guide)
+- [개인정보 처리방침 (Privacy Policy)](plantguide-privacy.html)
 - [계정 및 데이터 삭제 안내 (Account & Data Deletion)](plantguide-delete-account.html) — 삭제 요청: min@neuralab.kr
